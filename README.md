@@ -28,6 +28,14 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 <img width="600" height="400" alt="Screenshot 2026-12-05 122042" src="https://github.com/user-attachments/assets/d0ef0c68-515b-4a0e-8c41-b39db5ae4e72" />
 <img width="600" height="400" alt="Screenshot 2026-12-05 122056" src="https://github.com/user-attachments/assets/cfffcc5a-696b-4cca-a49d-4ac44f358e43" />
 <img width="600" height="400" alt="Screenshot 2026-12-05 122110" src="https://github.com/user-attachments/assets/c2a97cee-5fd2-456b-9848-0fcd7ff528eb" />
+
+
+1.Choose a plane, draw the main outline, and set the outer dimensions.
+2.Finish the sketch and extrude it to the base thickness.
+3.Sketch on a face, draw any raised bosses or connecting shapes, and extrude them.
+4.Sketch any side lugs or ears and extrude them onto the part.
+5.Draw circles at the hole positions and use Extrude Cut through the part.
+6.Apply Fillet to round sharp corners and edges
 ## sketch:
 <img width="600" height="400" alt="Screenshot 2026-12-05 122000" src="https://github.com/user-attachments/assets/fba01f69-1520-41e9-888f-d5e46661aa7b" />
 
