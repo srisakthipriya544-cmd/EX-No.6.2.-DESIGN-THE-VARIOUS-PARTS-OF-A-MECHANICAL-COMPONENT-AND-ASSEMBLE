@@ -8,7 +8,7 @@ To Design the various parts of a mechanical component and assemble it using a bo
 1. Autodesk fusion 360
 2. Windows 10
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload  
 
 ## COMMANDS USED:
 ### Align: 
